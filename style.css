@@ -1,0 +1,153 @@
+#wrapper{
+	width:960px;
+	margin:auto;
+}
+header{
+	height:120px;
+	width:960px;
+	float:left;
+	background:#cccccc; /* abu-abu header */
+}
+nav{
+	height:40px;
+	width:958px;
+	float:left;
+	background:#000000; /* hitam */
+	border:#666666 1px solid; /* abu-abu border */
+	overflow:auto;
+	margin:0px;
+	padding:0px;
+}
+nav ul li{
+	display:block;
+	float:left;
+	padding:5px 10px 5px 10px;
+	margin:0px;
+	border-right:#666666 1px solid; /* abu-abu border */
+	background:#cccccc; /* abu-abu */
+}
+nav ul li .submenu{
+	display:none;
+}
+nav ul li:hover .submenu{
+	display:block;
+	margin:0px;
+	width:100px;
+	position:absolute;
+	margin-top:5px;
+	border:#666666 1px solid; /* abu-abu */
+	margin-left:-11px;
+	background:#e0e0e0; /* abu-abu terang */
+}
+	
+nav ul li:hover .submenu li{
+	display:block;
+	width:89px;
+	padding:5px;
+	float:left;
+	border:none;
+}
+nav ul li a{
+	color:#000000; /* hitam */
+	text-decoration:none;
+}
+nav ul li a:hover{
+	text-decoration:underline;
+	color:#333333; /* hitam terang */
+}
+#wrapper article{
+	width:620px;
+	float:left;
+	padding:10px;
+	background:#f2f2f2; /* abu-abu muda */
+}
+#wrapper article #single{
+	margin:5px;
+	border:#666666 1px solid; /* abu-abu */
+	padding:5px;
+	font-size:14px;
+	float:left;
+	overflow:auto;
+	text-align:justify;
+	background:#e6e6e6; /* abu-abu */
+}
+#wrapper article #single #t-images{
+	width:150px;
+	height:150px;
+	float:left;
+	overflow:auto;
+	margin-right:5px;
+}
+#wrapper article #single h2{
+	margin:0px;
+	font-family:Times New Roman;
+	font-size:20px;
+	color:#000000; /* hitam */
+	padding:5px;
+	border:#666666 2px solid; /* abu-abu */
+	background:#cccccc; /* abu-abu */
+}
+#wrapper article #single #more a{
+	float:right;
+	overflow:auto;
+	border:#666666;
+	background:#e6e6e6; /* abu-abu */
+	padding:2px 10px 2px 10px;
+	margin-bottom:10px;
+	margin-right:10px;
+	margin-top:10px;
+	text-align:center;
+	text-decoration:none;
+	color:#000000; /* hitam */
+	-moz-border-radius:10px;
+	-webkit-border-radius:10px;
+}
+#wrapper article #single #more a:hover{
+	background:#000000; /* hitam */
+	color:#e6e6e6; /* abu-abu */
+	border:#666666 1px solid; /* abu-abu */
+}
+#wrapper aside{
+	width:300px;
+	float:left;
+	padding:10px;
+	background:#f2f2f2; /* abu-abu muda */
+}
+#wrapper aside .widget{
+	list-style:none;
+}
+#wrapper aside .widget ul{
+	list-style:none;
+	margin-left:-40px;
+}
+#wrapper aside .widget li a{
+	text-decoration:none;
+	color:#000000; /* hitam */
+}
+#wrapper aside .widget li a:hover{
+	text-decoration:underline;
+}
+footer{
+	width:960px;
+	float:left;
+	background:#000000; /* hitam */
+	color:#f2f2f2; /* abu-abu terang */
+}
+footer #column{
+	width:300px;
+	float:left;
+	padding:10px;
+	font-size:15px;
+}
+footer #column h2{
+	margin:0px;
+	margin-bottom:10px;
+	font-family:Cambria;
+	font-size:18px;
+	color:#cccccc; /* abu-abu */
+	font-weight:bold;
+}
+footer #column a{
+	color:#e6e6e6; /* abu-abu terang */
+	text-decoration:none;
+}
